@@ -16,5 +16,5 @@ Events
 Summer Travel
 -------------
 
- * Professor Gill is away Fri 6 to Fri 13th July (PLDI/Scotland) & Mon 30th to Mon 14th July (4th July + PDX + [WPTE](http://www.ki.informatik.uni-frankfurt.de/WPTE14/))
+ * Professor Gill is away Fri 6 to Fri 13th July ([PLDI](http://conferences.inf.ed.ac.uk/pldi2014/)/Scotland) & Mon 30th to Mon 14th July (4th July + PDX + [WPTE](http://www.ki.informatik.uni-frankfurt.de/WPTE14/))
  * Ryan is away June 4–11
