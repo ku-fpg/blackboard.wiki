@@ -2,12 +2,18 @@ This is where we store lab-specific information that is not project specific.
 
 Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
-Justin Dawson | 145   | Full | PhD | Armored Software
-Andrew Farmer | 145   | Full | PhD | HERMIT, PhD writeup
-Nick Shaheed  | 144   | PMs | BS  | HERMIT REU
-Ryan Scott    | 144   | Full | BS  | HERMIT REU
-Mike Stees    | 145   | Full | PhD | HERMIT Worker/wrapper & Life
-Brad Torrance | 144   | T,Tr++ | MS | HERMIT Worker/Wrapper & Life
+Justin Dawson | 145   | Full | PhD | [Armored Software](http://armoredsoftware.github.io/)
+Andrew Farmer | 145   | Full | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
+Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [Armatus](https://github.com/ku-fpg/armatus)
+Ryan Scott    | 144   | Full | BS | HERMIT REU, Armatus
+Mike Stees    | 145   | Full | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
+Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
+
+Meeting schedule
+----------------
+We meet every Tuesday.
+* HERMIT: 1 p.m.
+* Armatus: 3 p.m.
 
 Events
 ------
