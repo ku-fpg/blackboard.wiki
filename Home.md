@@ -12,7 +12,7 @@ Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 Meeting schedule
 ----------------
 We meet every Tuesday.
-* HERMIT: 1 p.m.
+* HERMIT: 11:15 a.m.
 * Armatus: 3 p.m.
 
 Events
