@@ -15,6 +15,7 @@ It can be useful to make a source package available for installation in the sand
 
 Sometimes one wants to share a single sandbox between multiple packages. This can be easily done with the --sandbox option:
 
-    $ cd /path/to/shared-sandbox$ cabal sandbox init --sandbox .
+    $ cd /path/to/shared-sandbox
+    $ cabal sandbox init --sandbox .
     $ cd /path/to/package-a$ cabal sandbox init --sandbox /path/to/shared-sandbox
     $ cd /path/to/package-b$ cabal sandbox init --sandbox /path/to/shared-sandbox
