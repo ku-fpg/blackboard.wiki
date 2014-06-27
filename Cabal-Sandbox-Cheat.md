@@ -17,5 +17,7 @@ Sometimes one wants to share a single sandbox between multiple packages. This ca
 
     $ cd /path/to/shared-sandbox
     $ cabal sandbox init --sandbox .
-    $ cd /path/to/package-a$ cabal sandbox init --sandbox /path/to/shared-sandbox
-    $ cd /path/to/package-b$ cabal sandbox init --sandbox /path/to/shared-sandbox
+    $ cd /path/to/package-a
+    $ cabal sandbox init --sandbox /path/to/shared-sandbox
+    $ cd /path/to/package-b
+    $ cabal sandbox init --sandbox /path/to/shared-sandbox
