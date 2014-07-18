@@ -19,3 +19,14 @@ Finally!
     %  jekyll serve
 
 Sets up server
+
+-----
+
+When I got 
+
+   Network error while fetching https://rubygems.org/quick/Marshal.4.8/github-pages-20.gemspec.rz
+
+This did not fixed it, but must help
+
+   gem update --system
+
