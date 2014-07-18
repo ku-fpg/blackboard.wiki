@@ -35,3 +35,8 @@ This did not fixed it, but must help
 How to run server like github pages
 
     bundle exec jekyll serve
+
+
+How up update the bundle
+
+    bundle update
