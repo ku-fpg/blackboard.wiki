@@ -16,12 +16,12 @@ Meeting schedule
 
 Events
 ------
- * Andrew defends in Aug 11th
 
 Summer Travel
 -------------
 
  * Professor Gill is away Fri 6 to Fri 13th July ([PLDI](http://conferences.inf.ed.ac.uk/pldi2014/)/Scotland) & Mon 30th to Mon 14th July (4th July + PDX + [WPTE](http://www.ki.informatik.uni-frankfurt.de/WPTE14/))
+ * Andrew is away August 1-4 and 15-18
  * Ryan is away June 4–11
  * Justin is away July 4-11 and July 17-19
 
