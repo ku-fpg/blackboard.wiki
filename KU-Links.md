@@ -1,0 +1,1 @@
+The KUCR PI compliance checklist URL has moved to <https://pichecklist.ku.edu/>
