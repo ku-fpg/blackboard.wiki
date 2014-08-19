@@ -4,8 +4,8 @@ Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
 Justin Dawson | 145   | Full | PhD | [Armored Software](http://armoredsoftware.github.io/)
 Andrew Farmer | 145   | Full | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
-Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [Armatus](https://github.com/ku-fpg/armatus)
-Ryan Scott    | 144   | Full | BS | HERMIT REU, Armatus
+Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/blank-canvas-active-examples)
+Ryan Scott    | 144   | Full | BS | HERMIT REU, `flipbook`
 Mike Stees    | 145   | Full | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
 Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 
