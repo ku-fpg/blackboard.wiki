@@ -9,9 +9,24 @@ Ryan Scott    | 144   | Full | BS | HERMIT REU, Armatus
 Mike Stees    | 145   | Full | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
 Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 
-Meeting schedule
-----------------
+## Summer 2014
+### Meeting schedule
+* HERMIT: Tuesdays, 11:15 a.m.
+* Armatus: Wednesdays, 2:30 p.m.
 
+### Events
+
+### Travel
+* Professor Gill is away Fri 6 to Fri 13th July ([PLDI](http://conferences.inf.ed.ac.uk/pldi2014/)/Scotland) & Mon 30th to Mon 14th July (4th July + PDX + [WPTE](http://www.ki.informatik.uni-frankfurt.de/WPTE14/))
+* Andrew is away August 1-4 and 15-18
+* Ryan is away June 4–11
+* Justin is away July 4-11 and July 17-19
+
+### Availability
+* Andrew spends the morning holed up somewhere, writing. He is reachable by email, and will be in the office between 1pm and 5pm daily.
+
+## Fall 2014
+### Class timetable
  Time    | Mon      |  Tues    | Wed      | Thur     | Fri     
 ---------|----------|----------|----------|----------|----------
   9:00   | EECS 776 |          | EECS 776 |          | EECS 776 
@@ -21,27 +36,10 @@ Meeting schedule
   1:00   |          |          |          |          |
   2:00   |          |          |          |          |
   3:00   |          |          |          |          |
-  4:00   |          |          |          |          |
+  4:00   |          | EECS 762 |          | EECS 762 |
   5:00   |          |          |          |          |
 
+### Meeting schedule
+* Tuesday, 3:15 p.m. (tentative)
 
-
-
-* HERMIT: Tuesdays, 11:15 a.m.
-* Armatus: Wednesdays, 2:30 p.m.
-
-Events
-------
-
-Summer Travel
--------------
-
- * Professor Gill is away Fri 6 to Fri 13th July ([PLDI](http://conferences.inf.ed.ac.uk/pldi2014/)/Scotland) & Mon 30th to Mon 14th July (4th July + PDX + [WPTE](http://www.ki.informatik.uni-frankfurt.de/WPTE14/))
- * Andrew is away August 1-4 and 15-18
- * Ryan is away June 4–11
- * Justin is away July 4-11 and July 17-19
-
-Availability
-------------
-
- * Andrew spends the morning holed up somewhere, writing. He is reachable by email, and will be in the office between 1pm and 5pm daily.
+### Events
