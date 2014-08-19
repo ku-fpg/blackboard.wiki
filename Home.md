@@ -11,6 +11,22 @@ Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 
 Meeting schedule
 ----------------
+
+ Time    | Mon      |  Tues    | Wed      | Thur     | Fri     
+---------|----------|----------|----------|----------|----------
+  9:00   | EECS 776 |          | EECS 776 |          | EECS 776 
+ 10:00   |          |          |          |          | 
+ 11:00   | EECS 541 |          | EECS 541 |          | 
+ 12:00   |          |          |          |          |
+  1:00   |          |          |          |          |
+  2:00   |          |          |          |          |
+  3:00   |          |          |          |          |
+  4:00   |          |          |          |          |
+  5:00   |          |          |          |          |
+
+
+
+
 * HERMIT: Tuesdays, 11:15 a.m.
 * Armatus: Wednesdays, 2:30 p.m.
 
