@@ -30,7 +30,7 @@ Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
  Time    | Mon      |  Tues    | Wed      | Thur     | Fri     
 ---------|----------|----------|----------|----------|----------
   9:00   | EECS 776 |          | EECS 776 |          | EECS 776 
- 10:00   |          |          |          |          | 
+ 10:00   | EECS 672 |          | EECS 672 |          | EECS 672
  11:00   | EECS 541 |          | EECS 541 |          | 
  12:00   |          |          |          |          |
   1:00   |          |          |          |          |
