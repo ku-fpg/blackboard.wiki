@@ -4,7 +4,7 @@ Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
 Justin Dawson | 145   | Full | PhD | [Armored Software](http://armoredsoftware.github.io/)
 Andrew Farmer | 145   | Full | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
-Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/blank-canvas-active-examples)
+Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/flipbook)
 Ryan Scott    | 144   | Full | BS | HERMIT REU, `flipbook`
 Mike Stees    | 145   | Full | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
 Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
@@ -35,7 +35,7 @@ Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
  12:00   |          |          |          |          |
   1:00   |          |          |          |          |
   2:00   |          |          |          |          |
-  3:00   |          |          |          |          |
+  3:00   | EECS 665 |          | EECS 665 |          | EECS 665
   4:00   |          | EECS 762 |          | EECS 762 |
   5:00   |          |          |          |          |
 
