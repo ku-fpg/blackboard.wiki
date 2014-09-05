@@ -2,11 +2,11 @@ This is where we store lab-specific information that is not project specific.
 
 Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
-Justin Dawson | 145   | Full | PhD | [Armored Software](http://armoredsoftware.github.io/)
-Andrew Farmer | 145   | Full | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
+Justin Dawson | 145   | TRF before 4 | PhD | [Armored Software](http://armoredsoftware.github.io/)
+Andrew Farmer | 145   | (Facebook) | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
 Nick Shaheed  | 144   | PMs | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/flipbook)
 Ryan Scott    | 144   | Full | BS | HERMIT REU, `flipbook`
-Mike Stees    | 145   | MWTF before 3PM | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
+Mike Stees    | 145   | MWTF before 3 | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
 Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 
 ## Summer 2014
