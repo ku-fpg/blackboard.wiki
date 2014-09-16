@@ -21,3 +21,7 @@ Sometimes one wants to share a single sandbox between multiple packages. This ca
     $ cabal sandbox init --sandbox /path/to/shared-sandbox
     $ cd /path/to/package-b
     $ cabal sandbox init --sandbox /path/to/shared-sandbox
+
+To unregister a package, use `cabal sandbox hc-pkg`
+
+    $ cabal sandbox hc-pkg unregister story-board 
