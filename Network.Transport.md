@@ -18,15 +18,21 @@ To start
 
 ### Transport
 
+To create a network abstraction layer, use one of the Network.Transport.* packages.
+
  * newEndPoint :: (...) -> IO EndPoint
 
 ### EndPoint
+
+Network endpoint.
  
  * receive :: IO Event
  * address :: EndPointAddress
  * connect :: EndPointAddress -> (...) -> IO Connection
 
 ### Connection
+
+Lightweight connection to an endpoint.
 
  * send :: [ByteString] -> IO  ()
 
