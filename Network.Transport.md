@@ -1,3 +1,7 @@
+To start
+
+ * initTransport :: (...) -> IO Transport
+
 ### Transport
 
  * newEndPoint :: (...) -> IO EndPoint
