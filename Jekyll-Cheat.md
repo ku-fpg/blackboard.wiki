@@ -55,3 +55,5 @@ You can find the source code for Jekyll at [github.com/jekyll/jekyll](https://gi
           {{ sidebar | markdownify }}
 
 (Yes, really!)
+
+ * https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
