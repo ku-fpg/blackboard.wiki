@@ -49,11 +49,3 @@ You can find the source code for the Jekyll new theme at: [github.com/jglovier/j
 
 You can find the source code for Jekyll at [github.com/jekyll/jekyll](https://github.com/jekyll/jekyll)
 
-## Hacking Liquid
-
-          {% capture sidebar %}{% include "sidebar.md" %}{% endcapture %}
-          {{ sidebar | markdownify }}
-
-(Yes, really!)
-
- * https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
