@@ -1,6 +1,8 @@
+## Restarting
 
+    sudo /usr/sbin/apachectl restart
 
-How to turn on debugging of req/resp:
+## How to turn on debugging of req/resp:
 
 Uncomment:
 
