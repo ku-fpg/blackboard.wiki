@@ -9,6 +9,7 @@ These would make good MS or BS projects.
 | BS or MS | Add a ':h' command to GHCi that automagically looks up and displays the haddock documentation for a function or type. Also would be nice to hoogle things from GHCi. See https://ghc.haskell.org/trac/ghc/ticket/2168 | [GHCi-api](https://www.haskell.org/haskellwiki/GHC/GHCi) |
 | BS | Invent a Minecraft monad, and connect it to a Minecraft server |
 | BS or MS | Work on improving story board to replace beamer |
+| MS | Add a Wakarusa case study / example |
 
 
  
