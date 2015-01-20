@@ -8,6 +8,7 @@ Andrew Farmer | 145   | AM PhD, PM HERMIT | PhD | [HERMIT](http://www.ittc.ku.ed
 (old)Nick Shaheed  | 144   | TR4+ | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/flipbook)
 (old)Ryan Scott    | 144   | Full | BS | HERMIT REU, `flipbook`
 (old)Jim Stanton   | 144   | TR PMs-- | BS | HERMIT REU |
+Josh Filstrup  | 145  | MWF | PhD | HERMIT/Wakarusa |
 (old)Mike Stees    | 145   | MWTF before 3 | PhD | HERMIT, [Worker/Wrapper](http://www.ittc.ku.edu/csdl/fpg/theory/workerwrapper.html), & [Life](https://github.com/ku-fpg/better-life)
 (old)Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
 
