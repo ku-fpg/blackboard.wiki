@@ -4,6 +4,8 @@ Here are the KU travel rules and procedures, so I remember.
  
 Mail pam@ittc for permission to go.
 
+Perhaps use bbonnel@travelleaders.com
+
 ### During the trip
 
 ### After the trip
