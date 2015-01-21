@@ -12,6 +12,7 @@ Josh Filstrup  | 145  | MWF | PhD | HERMIT/Wakarusa |
 Mark Grebe | 144 | TR before 11 after 2:30 | PhD | Wakarusa/Armored Software
 Mike Stees    | 145   | TRF | PhD | Array DSL / [Life](https://github.com/ku-fpg/better-life)
 (old)Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
+Aditya Ravikanti |        | MWF | MS | Wakarusa |
 
 ## Summer 2014
 ### Meeting schedule
