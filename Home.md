@@ -2,7 +2,7 @@ This is where we store lab-specific information that is not project specific.
 
 Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
-Justin Dawson | 145   | M 9-12, TRF 9-5 | PhD | [Armored Software](http://armoredsoftware.github.io/)
+Justin Dawson | 145   | M 9-12, TRF 9-5 | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
 (old)Aleksander Eskilson | 144 | ?? | BS | 
 Andrew Farmer | 145   | AM PhD, PM HERMIT | PhD | [HERMIT](http://www.ittc.ku.edu/csdl/fpg/software/hermit.html), PhD writeup
 (old)Nick Shaheed  | 144   | TR4+ | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/flipbook)
