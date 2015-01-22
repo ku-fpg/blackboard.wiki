@@ -9,7 +9,7 @@ Josh Filstrup  | 145  | MWF | PhD | HERMIT/[Wakarusa](https://github.com/ku-fpg/
 Mark Grebe | 144 | TR before 11 after 2:30 | PhD | Wakarusa/Armored Software
 Aditya Ravikanti |        | MWF | MS | Wakarusa |
 Ryan Scott    | 144   | TR after 1, F | BS | HERMIT/Wakarusa/[`blank-canvas`](https://github.com/ku-fpg/blank-canvas)
-(old)Nick Shaheed  | 144   | TR4+ | BS | HERMIT REU, [`flipbook`](https://github.com/nshaheed/flipbook)
+Nick Shaheed  | 144   | TR 3:30+, some M 10~12 | BS | HERMIT REU, [`blank-canvas`](https://github.com/ku-fpg/blank-canvas)
 Jim Stanton    | 144   | 10~2 F + some MW | BS | Wakarusa REU |
 Mike Stees    | 145   | TRF | PhD | Array DSL / [Life](https://github.com/ku-fpg/better-life)
 (old)Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
