@@ -10,7 +10,7 @@ Mark Grebe | 144 | TR before 11 after 2:30 | PhD | Wakarusa/Armored Software
 Aditya Ravikanti |        | MWF | MS | Wakarusa |
 Ryan Scott    | 144   | TR after 1, F | BS | HERMIT/Wakarusa/[`blank-canvas`](https://github.com/ku-fpg/blank-canvas)
 Nick Shaheed  | 144   | TR 3:30+, some M 10~12 | BS | HERMIT REU, [`blank-canvas`](https://github.com/ku-fpg/blank-canvas)
-Jim Stanton    | 144   | 10~2 MF + some M | BS | Wakarusa REU |
+Jim Stanton    | 144   | 10~2 MF + some W | BS | Wakarusa REU |
 Mike Stees    | 145   | TRF | PhD | Array DSL / [Life](https://github.com/ku-fpg/better-life)
 Brad Torrence | 144 | On Demand | PhD | Design by Evolution
 
