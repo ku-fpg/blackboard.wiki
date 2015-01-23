@@ -12,7 +12,7 @@ Ryan Scott    | 144   | TR after 1, F | BS | HERMIT/Wakarusa/[`blank-canvas`](ht
 Nick Shaheed  | 144   | TR 3:30+, some M 10~12 | BS | HERMIT REU, [`blank-canvas`](https://github.com/ku-fpg/blank-canvas)
 Jim Stanton    | 144   | 10~2 F + some MW | BS | Wakarusa REU |
 Mike Stees    | 145   | TRF | PhD | Array DSL / [Life](https://github.com/ku-fpg/better-life)
-(old)Brad Torrence | 144   | T,Tr++ | MS | HERMIT, Worker/Wrapper, & Life
+Brad Torrence | 144 | On Demand | PhD | Design by Evolution
 
 ## Spring 2015
 ### Class timetable
