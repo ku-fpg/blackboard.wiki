@@ -23,8 +23,8 @@ Brad Torrence | 144 | On Demand | PhD | Design by Evolution
  11:00   |          | EECS 739 |          | EECS 739 | 
  12:00   |          |          | EECS 582 |          |
   1:00   |          | EECS 768 | EECS 582 | EECS 768 |
-  2:00   |          |          | (lab)    |          |
-  3:00   |          |          |          |          | 
+  2:30   |          | EECS 837 | (lab)    | EECS 837 |
+  3:00   |          | EECS 837 |          | EECS 837 | 
   4:00   |          |          |          |          |
   5:00   |          |          |          |          |
 
