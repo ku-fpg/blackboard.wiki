@@ -1,4 +1,4 @@
-Course Requirements for PhD
+## Course Requirements for PhD
 
 Students admitted to the program with their M.S. degree must complete:
  * EECS Colloquium (EECS 802), recommend taking it your first semester
