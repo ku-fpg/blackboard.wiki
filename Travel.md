@@ -6,6 +6,14 @@ Mail pam@ittc for permission to go.
 
 Perhaps use bbonnel@travelleaders.com
 
+## At the Trip
+
+ * Charger for correct country
+ * Toiletries
+ * Passport
+ * Ticket
+
+ 
 ### During the trip
 
 ### After the trip
