@@ -10,7 +10,7 @@ These would make good MS or BS projects.
 | BS | Invent a Minecraft monad, and connect it to a Minecraft server |
 | BS or MS | Work on improving story board to replace beamer |
 | MS | Add a Wakarusa case study / example |
-
+| BS or MS | Add a Scotty capability for dynamic/real-time form reading.  ^R should refresh/reload everything. Based of incremental deltas to state |
 
  
 
