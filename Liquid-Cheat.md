@@ -11,13 +11,14 @@
 
 ## Detecting Type
 
-Term      | size  | append
-----------|-------| -----
-""        | 0     | TRUE
-"Foo"     | 3     | TRUE
-[1,2,3]   | 3     | FALSE
-Chair: X  | 1     | FALSE
-123       | 8     | FALSE
+Term      | size  | append | plus    |
+----------|-------| -------|---------|
+""        | 0     | TRUE   | FALSE  
+"Foo"     | 3     | TRUE   | FALSE  
+[1,2,3]   | 3     | FALSE  | FALSE  
+Chair: X  | 1     | FALSE  | FALSE  
+123       | 8     | FALSE  | TRUE   
+0         | 8     | FALSE  | TRUE   
 
 ````
     {{ m1 | jsonify }}                            |
