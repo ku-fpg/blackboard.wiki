@@ -5,18 +5,23 @@
 
 (Yes, really!)
 
- * https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
-
 ## Number to String 
 
     {% capture year %}{{ item.year }}{% endcapture %}
 
 ## Detecting Type
 
-Term      | size
-----------|-------
+Term      | size  | 
+----------|-------|
 ""        | 0
 "Foo"     | 3
 [1,2,3]   | 3
 Chair: X  | 1
+
+## Links
+
+ * https://github.com/Shopify/liquid/wiki/Liquid-for-Designers
+ * http://liquidmarkup.org/
+ * http://jekyllrb.com/
+ * https://docs.shopify.com/themes/liquid-documentation/basics
 
