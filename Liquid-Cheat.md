@@ -11,3 +11,12 @@
 
     {% capture year %}{{ item.year }}{% endcapture %}
 
+## Detecting Type
+
+Term      | size
+----------|-------
+""        | 0
+"Foo"     | 3
+[1,2,3]   | 3
+Chair: X  | 1
+
