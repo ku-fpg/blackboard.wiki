@@ -12,11 +12,17 @@
 ## Detecting Type
 
 Term      | size  | append
-----------|-------|
-""        | 0
+----------|-------| -----
+""        | 0     | 
 "Foo"     | 3
 [1,2,3]   | 3
 Chair: X  | 1
+
+````
+    size {{ m1.size | jsonify }}<BR>
+    {% assign t = m1 | append: '' %}
+    append{% if m1 ==	t %}TRUE{% else %}FALSE{% endif %}<BR>
+````
 
 ## Links
 
