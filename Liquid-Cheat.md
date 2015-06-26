@@ -23,14 +23,11 @@ Term      | size  | append | plus    |
 Chair: X  | 1     | FALSE  | FALSE  
 
 ````
-    {{ m1 | jsonify }}                            |
-
-    {{ m1.size | jsonify }}                        |
-
-    {% assign t = m1 | append: '' %}
-    {% if m1 == t %}TRUE{% else %}FALSE{% endif %} |
-
+{% include typecase.liquid value=... %}
 ````
+
+Returns: number, list, object, string
+
 
 ## Links
 
