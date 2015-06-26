@@ -13,16 +13,20 @@
 
 Term      | size  | append
 ----------|-------| -----
-""        | 0     | 
-"Foo"     | 3
-[1,2,3]   | 3
-Chair: X  | 1
+""        | 0     | TRUE
+"Foo"     | 3     | TRUE
+[1,2,3]   | 3     | FALSE
+Chair: X  | 1     | FALSE
+123       | 8     | FALSE
 
 ````
-    size {{ m1.size | jsonify }}<BR>
+    {{ m1 | jsonify }}                            |
+
+    {{ m1.size | jsonify }}                        |
 
     {% assign t = m1 | append: '' %}
-    append{% if m1 ==	t %}TRUE{% else %}FALSE{% endif %}<BR>
+    {% if m1 == t %}TRUE{% else %}FALSE{% endif %} |
+
 ````
 
 ## Links
