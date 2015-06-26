@@ -20,6 +20,7 @@ Chair: X  | 1
 
 ````
     size {{ m1.size | jsonify }}<BR>
+
     {% assign t = m1 | append: '' %}
     append{% if m1 ==	t %}TRUE{% else %}FALSE{% endif %}<BR>
 ````
