@@ -11,7 +11,7 @@
 
 ## Detecting Type
 
-Term      | size  | 
+Term      | size  | append
 ----------|-------|
 ""        | 0
 "Foo"     | 3
