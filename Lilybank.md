@@ -20,6 +20,9 @@ We have emacs
 
     sudo dnf install zlib-devel
 
+### Alex and Happy
+
+    sudo dnf install alex happy
 
 
 ####Useful to know
