@@ -22,8 +22,7 @@ We have emacs
 
 ### Alex and Happy
 
-    sudo dnf install alex happy
-
+    cabal install happy alex # outside sandbox
 
 ####Useful to know
 
