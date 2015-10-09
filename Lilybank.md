@@ -11,6 +11,8 @@ We have emacs
 
     sudo dnf copr enable petersen/ghc-7.10.2
     sudo dnf install ghc cabal-install # install 7.10
+    sudo yum install gcc  # needed for .h files?
+
 
 
 ####Useful to know
