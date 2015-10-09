@@ -7,6 +7,13 @@
     sudo yum install emacs
     emacs boot.hs # make my HOME = /local/andygill
 
-    sudo yum install haskell-platform  # install 7.8
+We have emacs
+
     sudo dnf copr enable petersen/ghc-7.10.2
-    sudo dnf install ghc cabal-install  --best --allowerasing
+    sudo dnf install ghc cabal-install # install 7.10
+
+
+####Useful to know
+
+    sudo dnf remove cabal-install
+
