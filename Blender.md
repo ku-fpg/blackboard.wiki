@@ -12,3 +12,4 @@
 |------|-------|
 | num keys | rotate mesh |
 | Z | Wireframe on/off |
+| num key 5 | perspective / orographic |
