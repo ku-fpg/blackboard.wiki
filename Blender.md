@@ -6,3 +6,8 @@
 
  * keypad moves view around
  * MMB + mouse also moved view 
+
+
+| Keys | Usage |
+|------|-------|
+| Z | Wireframe on/off |
