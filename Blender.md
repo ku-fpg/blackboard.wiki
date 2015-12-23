@@ -10,4 +10,5 @@
 
 | Keys | Usage |
 |------|-------|
+| num keys | rotate mesh |
 | Z | Wireframe on/off |
