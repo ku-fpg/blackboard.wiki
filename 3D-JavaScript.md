@@ -12,3 +12,9 @@ Common Libraries used for threejs.
 
  * Between Library
    * http://www.createjs.com/tweenjs
+
+### Stack Overflow
+
+You need to run `camera.updateProjectionMatrix()` after changing `.fov`, etc, in a camera.  
+ * <http://stackoverflow.com/questions/22212152/threejs-update-camera-fov>
+
