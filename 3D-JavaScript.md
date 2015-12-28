@@ -18,3 +18,6 @@ Common Libraries used for threejs.
 You need to run `camera.updateProjectionMatrix()` after changing `.fov`, etc, in a camera.  
  * <http://stackoverflow.com/questions/22212152/threejs-update-camera-fov>
 
+`THREE.OrbitControls` overrides the camera.lookAt method.
+ * <http://stackoverflow.com/questions/10325095/threejs-camera-lookat-has-no-effect-is-there-something-im-doing-wrong>
+
