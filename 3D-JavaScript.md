@@ -13,6 +13,10 @@ Common Libraries used for threejs.
  * Between Library
    * http://www.createjs.com/tweenjs
 
+Descriptions of issues
+
+ * <https://www.khronos.org/webgl/wiki/WebGL_and_OpenGL_Differences#Non-Power_of_Two_Texture_Support>
+
 ### Stack Overflow
 
 You need to run `camera.updateProjectionMatrix()` after changing `.fov`, etc, in a camera.  
