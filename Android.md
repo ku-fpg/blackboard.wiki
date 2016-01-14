@@ -3,3 +3,5 @@
 
     % ~/Library/Android/sdk/platform-tools/adb
 
+    % adb shell wm size reset && adb reboot
+    % adb shell wm size 480 && adb reboot  
