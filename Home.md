@@ -2,12 +2,12 @@ This is where we store lab-specific information that is not project specific.
 
 Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
-Justin Dawson | 145   | M 9-12, TRF 9-5 | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
+Justin Dawson | 145   |  | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
 Andy Gill | 252 | TR + F, 9-5 | | 
-Mark Grebe | 144 | TR before 11 after 2:30 | PhD | Wakarusa/Armored Software
-Jim Stanton    | 144   | 10~2 MF + some W | BS | Wakarusa REU |
-Brad Torrence | 144 | On Demand | PhD | Design by Evolution
-David Young  | N/A | 2:30+ TR | BS | 
+Mark Grebe | 144 |  | PhD | Wakarusa/Armored Software
+Jim Stanton    | 144   |  | BS | Wakarusa REU |
+Brad Torrence | 144 |   | PhD | Design by Evolution
+David Young  | N/A |  | BS | 
 
 ## Spring 2016
 
