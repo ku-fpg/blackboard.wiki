@@ -4,7 +4,7 @@ Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
 Justin Dawson | 145   |  | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
 Andy Gill | 252 | TR + F, 9-5 | | 
-Mark Grebe | 144 |  | PhD | Wakarusa/Armored Software
+Mark Grebe | 144 | TR 11-2 | PhD | Wakarusa/Armored Software
 Jim Stanton    | 144   |  | BS | Wakarusa REU |
 Brad Torrence | 144 |   | PhD | Design by Evolution
 David Young  | N/A |  | BS | 
@@ -15,8 +15,8 @@ David Young  | N/A |  | BS |
 
  Time    | Mon      |  Tues    | Wed      | Thur     | Fri     
 ---------|----------|----------|----------|----------|----------
-  9:00   |          |          |          |          |  
- 10:00   |          |          |          |          |  
+  9:00   |          | EECS 843 |          | EECS 843 |  
+ 10:00   |          | EECS 843 |          | EECS 843 |  
  11:00   |          |          |          |          | 
  12:00   | EECS 582 |          | EECS 582 |          |
   1:00   | EECS 582 |          | EECS 582 |          |
