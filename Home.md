@@ -7,7 +7,7 @@ Andy Gill | 252 | TR + F, 9-5 | |
 Mark Grebe | 144 | TR 11-2 | PhD | Wakarusa/Armored Software
 Jim Stanton    | 144   |  | BS | Wakarusa REU |
 Brad Torrence | 144 |   | PhD | Design by Evolution
-David Young  | N/A | TR 11:15-3  | BS | 
+David Young  | 144 | TR 11:15-3  | BS | 
 
 ## Spring 2016
 
