@@ -2,7 +2,7 @@ This is where we store lab-specific information that is not project specific.
 
 Who           | Where | When | Why | What
 ------------- | ----- | ---- | --- | -----
-Justin Dawson | 145   |  | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
+Justin Dawson | 145   |M-F 9-5  | PhD | [Armored Software](http://armoredsoftware.github.io/)/Wakarusa
 Andy Gill | 252 | TR + F, 9-5 | | 
 Mark Grebe | 144 | TR 11-2 | PhD | Wakarusa/Armored Software
 Jim Stanton    | 144   |  | BS | Wakarusa REU |
