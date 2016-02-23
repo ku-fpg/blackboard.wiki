@@ -6,7 +6,7 @@ Justin Dawson | 145   |M-F 9-5  | PhD | [Armored Software](http://armoredsoftwar
 Andy Gill | 252 | TR + F, 9-5 | | 
 Mark Grebe | 144 | TR 11-2 | PhD | Wakarusa/Armored Software
 Jim Stanton    | 144   |  | BS | Wakarusa REU |
-Brad Torrence | 144 |   | PhD | Design by Evolution
+Brad Torrence | 144 |   | PhD | ??
 David Young  | 144 | TR 11:15-3  | BS | 
 
 ## Spring 2016
