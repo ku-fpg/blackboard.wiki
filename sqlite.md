@@ -11,3 +11,7 @@ Id          Name        Assignment  timestamp
 2           A           B           2016-01-16 22:45:31
 3           A           B           2016-01-17 03:09:34
 ````
+
+## Links
+
+ * https://www.sqlite.org/cli.html
