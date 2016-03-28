@@ -12,6 +12,7 @@
 | Keys | Usage |
 |------|-------|
 | T | Toggle left-hand-side menu on main view |
+| N | Toogle rhs menu (sorta inspector for specific objects) |
 | num keys | rotate mesh |
 | num 0 | camera view (toggle) |
 | Z | Wireframe on/off |
