@@ -1,6 +1,7 @@
 # What we've figured out
 
  * "start/option" for MMB
+    * Go to "User Preferences" > "Input" > "Emulate 3 Button Mouse". So you can use Alt+Left Mouse to do the same function. 
 
 ### Nav 3D space
 
