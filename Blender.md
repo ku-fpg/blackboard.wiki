@@ -11,6 +11,7 @@
 
 | Keys | Usage |
 |------|-------|
+| T | Toggle left-hand-side menu on main view |
 | num keys | rotate mesh |
 | Z | Wireframe on/off |
 | num key 5 | perspective / orographic |
