@@ -6,8 +6,8 @@
 ### Nav 3D space
 
  * keypad moves view around
- * MMB + mouse also moved view 
-
+ * MMB + clicking mouse also moved view  (option + pad)
+ * RMB + clicking mouse selects something (control + pad)
 
 | Keys | Usage |
 |------|-------|
