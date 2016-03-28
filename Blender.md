@@ -17,3 +17,5 @@
 ### File Formats
 
  * Collada seems widely used, and there are parsers for it.
+   * https://github.com/jagenjo/collada.js
+
