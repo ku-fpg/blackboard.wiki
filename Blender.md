@@ -7,7 +7,7 @@
 
  * keypad moves view around
  * MMB + clicking mouse also moved view  (option + pad)
- * RMB + clicking mouse selects something (control + pad)
+ * RMB + clicking mouse *selects* something (command + pad)
 
 | Keys | Usage |
 |------|-------|
