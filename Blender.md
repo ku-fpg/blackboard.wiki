@@ -13,3 +13,7 @@
 | num keys | rotate mesh |
 | Z | Wireframe on/off |
 | num key 5 | perspective / orographic |
+
+### File Formats
+
+ * Collada seems widely used, and there are parsers for it.
