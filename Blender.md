@@ -18,6 +18,9 @@
 | Z | Wireframe on/off |
 | num key 5 | perspective / orographic |
 
+
+TODO: shift/control with mousewhell
+
 ### File Formats
 
  * Collada seems widely used, and there are parsers for it.
