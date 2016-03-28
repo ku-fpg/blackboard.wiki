@@ -13,6 +13,7 @@
 |------|-------|
 | T | Toggle left-hand-side menu on main view |
 | num keys | rotate mesh |
+| num 0 | camera view (toggle) |
 | Z | Wireframe on/off |
 | num key 5 | perspective / orographic |
 
