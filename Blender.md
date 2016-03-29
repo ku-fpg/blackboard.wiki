@@ -29,3 +29,8 @@ TODO: shift/control with mousewhell
  * Collada seems widely used, and there are parsers for it.
    * https://github.com/jagenjo/collada.js
 
+### Links
+
+ * https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro
+ * https://www.youtube.com/watch?v=QWwPoRiKQxc
+
