@@ -17,7 +17,8 @@
 | num 0 | camera view (toggle) |
 | Z | Wireframe on/off |
 | num key 5 | perspective / orographic |
-
+| e | extrude - with multiple points, extend outwards with autograb |
+| g | grab, before translate, then xyz if needed |
 
 TODO: shift/control with mousewhell
 
