@@ -33,4 +33,5 @@ TODO: shift/control with mousewhell
 
  * https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro
  * https://www.youtube.com/watch?v=QWwPoRiKQxc
+ * https://www.youtube.com/watch?v=lY6KPrc4uMw&list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS
 
