@@ -35,3 +35,4 @@ TODO: shift/control with mousewhell
  * https://www.youtube.com/watch?v=QWwPoRiKQxc
  * https://www.youtube.com/watch?v=lY6KPrc4uMw&list=PLda3VoSoc_TR7X7wfblBGiRz-bvhKpGkS
  * http://www.blenderguru.com/articles/cycles-shader-encyclopedia/
+ * https://www.khronos.org/files/collada_reference_card_1_4.pdf
