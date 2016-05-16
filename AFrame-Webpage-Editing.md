@@ -4,3 +4,7 @@ dmarcos [11:34 AM]
  
 GitHub
  * aframevr/aframe-boilerplate - A-Frame Starter Kit: Create your first "Hello World" WebVR scene
+
+bryik [11:36 AM] 
+I use the boilerplate linked above. For really small scenes or tests I use codepen.
+ * e.g. http://codepen.io/bryik/pen/GZLoQv
