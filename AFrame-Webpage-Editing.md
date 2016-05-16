@@ -8,3 +8,7 @@ GitHub
 bryik [11:36 AM] 
 I use the boilerplate linked above. For really small scenes or tests I use codepen.
  * e.g. http://codepen.io/bryik/pen/GZLoQv
+
+
+anj [11:58 AM] 
+@andygill * https://github.com/aframevr/aframe-editor
