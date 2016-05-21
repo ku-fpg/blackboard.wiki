@@ -1,11 +1,24 @@
-About `npm` the package manager for nodejs and JavaScript. Local packages stored in node_modules.
+## Links
+
+* https://www.sitepoint.com/beginners-guide-node-package-manager/
+
+About `npm` the package manager for nodejs and JavaScript.
 
 ## List
 
-List all packages installed, local/global, by what was asked for. 
+List all packages installed, local/global, by what was asked for. Local packages stored in node_modules. Default is local.
+
 
 ````
 % npm list 
 % npm list -g 
 % npm list --depth=0
 ````
+
+## install/uninstall
+
+````
+% npm install foobar
+% npm uninstall foobar
+````
+
