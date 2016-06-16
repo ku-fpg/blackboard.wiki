@@ -22,3 +22,10 @@ List all packages installed, local/global, by what was asked for. Local packages
 % npm uninstall foobar
 ````
 
+## To build a package
+
+````
+% npm install
+% npm run build 
+````
+
