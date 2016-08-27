@@ -29,3 +29,13 @@ List all packages installed, local/global, by what was asked for. Local packages
 % npm run build 
 ````
 
+## New Package
+
+````
+% npm init
+````
+
+Add `"private":true` to package.json
+
+
+
