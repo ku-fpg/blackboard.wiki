@@ -37,5 +37,10 @@ List all packages installed, local/global, by what was asked for. Local packages
 
 Add `"private":true` to package.json
 
+````
+% npm install --save express
+````
+Also adds to package.json
 
+ * https://www.codefellows.org/blog/create-a-node-js-project-from-scratch-with-node-sass/
 
